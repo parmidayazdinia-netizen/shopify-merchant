@@ -1,0 +1,1 @@
+"""Shopping system test suite."""
